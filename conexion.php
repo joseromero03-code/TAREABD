@@ -1,0 +1,12 @@
+<?php
+$host = "localhost";
+$dbname = "tareadb";
+$user = "root";
+$pass = "root";
+
+try {
+    $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $user, $pass);
+} catch (Exception $e) {
+    die("Error de conexión: " . $e->getMessage());
+}
+?>
